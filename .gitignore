@@ -1,0 +1,53 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace file
+go.work
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories
+vendor/
+
+# GoLand
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Benchmark results
+benchmark_results_*.txt
+benchmark_statistical_results_*.json
+
+# Charts (keep the ones in benchmark_charts/, ignore generated ones)
+*.png
+!benchmark_charts/**/*.png
+
+# Temporary files
+*.tmp
+*.log
+

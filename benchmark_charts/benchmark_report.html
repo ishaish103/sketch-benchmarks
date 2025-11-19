@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithm Benchmark Comparison Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 1.2em;
+        }
+        
+        h2 {
+            color: #34495e;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+        
+        .chart-container {
+            margin: 30px 0;
+            text-align: center;
+            background-color: #fafafa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .chart-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .chart-description {
+            margin-top: 15px;
+            font-style: italic;
+            color: #666;
+            line-height: 1.5;
+        }
+        
+        .summary-section {
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+        
+        .algorithm-card {
+            background-color: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .algorithm-card h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .metric-card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .metric-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #3498db;
+        }
+        
+        .metric-label {
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            color: #7f8c8d;
+        }
+        
+        .highlight {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        
+        .highlight h4 {
+            margin-top: 0;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Algorithm Benchmark Comparison Report</h1>
+        <div class="subtitle">Performance Analysis of Space-Saving, Top-K, and Naive Algorithms</div>
+        
+        <div class="summary-section">
+            <h2>📊 Executive Summary</h2>
+            <p>This report presents a comprehensive performance comparison of three different algorithms for tracking top-k frequent items:</p>
+            
+            <div class="metrics-grid">
+                <div class="algorithm-card">
+                    <h3>🎯 Space-Saving Algorithm</h3>
+                    <p><strong>Best for:</strong> Memory-constrained environments with streaming data</p>
+                    <p><strong>Memory:</strong> O(k) - Fixed memory usage</p>
+                    <p><strong>Accuracy:</strong> Approximate with error bounds</p>
+                </div>
+                
+                <div class="algorithm-card">
+                    <h3>🔝 Top-K Algorithm</h3>
+                    <p><strong>Best for:</strong> Exact results with moderate data sizes</p>
+                    <p><strong>Memory:</strong> O(n) - Grows with unique items</p>
+                    <p><strong>Accuracy:</strong> Exact results</p>
+                </div>
+                
+                <div class="algorithm-card">
+                    <h3>📈 Naive Algorithm</h3>
+                    <p><strong>Best for:</strong> Baseline comparison and small datasets</p>
+                    <p><strong>Memory:</strong> O(n) - Full data storage</p>
+                    <p><strong>Accuracy:</strong> Exact results</p>
+                </div>
+            </div>
+        </div>
+
+        <h2>⚡ Performance Comparison</h2>
+        <div class="chart-container">
+            <img src="performance_comparison.png" alt="Performance Comparison Chart">
+            <div class="chart-description">
+                This chart compares the execution time (ns/op) across different operation types. 
+                Lower values indicate better performance. Space-Saving consistently shows excellent 
+                performance across all operations.
+            </div>
+        </div>
+
+        <div class="highlight">
+            <h4>🏆 Key Performance Insights</h4>
+            <ul>
+                <li><strong>Space-Saving</strong> shows the most consistent performance across all operations</li>
+                <li><strong>Login operations</strong> are fastest across all algorithms</li>
+                <li><strong>Concurrent operations</strong> reveal the scalability differences between algorithms</li>
+                <li><strong>Memory usage</strong> operations show significant differences in efficiency</li>
+            </ul>
+        </div>
+
+        <h2>💾 Memory Usage Analysis</h2>
+        <div class="chart-container">
+            <img src="memory_usage_comparison.png" alt="Memory Usage Comparison">
+            <div class="chart-description">
+                Memory consumption comparison showing both bytes per operation and allocations per operation. 
+                Space-Saving demonstrates superior memory efficiency, especially important for high-throughput systems.
+            </div>
+        </div>
+
+        <h2>🔥 Performance Heatmap</h2>
+        <div class="chart-container">
+            <img src="performance_heatmap.png" alt="Performance Heatmap">
+            <div class="chart-description">
+                Logarithmic scale heatmap showing performance across all benchmarks. Darker colors indicate 
+                higher execution times. This visualization helps identify performance bottlenecks across 
+                different algorithm-benchmark combinations.
+            </div>
+        </div>
+
+        <h2>📈 Algorithm Overview</h2>
+        <div class="chart-container">
+            <img src="algorithm_overview.png" alt="Algorithm Overview">
+            <div class="chart-description">
+                Comprehensive overview showing performance, memory usage, allocations, and normalized 
+                average performance across all algorithms. The bottom-right chart shows normalized 
+                scores for easy comparison.
+            </div>
+        </div>
+
+        <h2>🚀 Speedup Analysis</h2>
+        <div class="chart-container">
+            <img src="speedup_analysis.png" alt="Speedup Analysis">
+            <div class="chart-description">
+                Performance speedup comparison using the Naive algorithm as baseline. Values above 1.0x 
+                indicate better performance than the baseline. Space-Saving and Top-K both show significant 
+                improvements over the naive approach.
+            </div>
+        </div>
+
+        <div class="summary-section">
+            <h2>🎯 Recommendations</h2>
+            
+            <div class="highlight">
+                <h4>🏅 When to Use Each Algorithm</h4>
+                <ul>
+                    <li><strong>Space-Saving:</strong> Choose for high-throughput streaming applications where memory is constrained and approximate results are acceptable</li>
+                    <li><strong>Top-K:</strong> Select when you need exact results and have sufficient memory for the expected number of unique items</li>
+                    <li><strong>Naive:</strong> Use only for small datasets or as a baseline for comparison</li>
+                </ul>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">~1.3k</div>
+                    <div class="metric-label">ns/op Average (Space-Saving)</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">~6.7k</div>
+                    <div class="metric-label">Bytes/op Average</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">~25</div>
+                    <div class="metric-label">Allocs/op Average</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>📅 Report generated on: <span id="current-date"></span></p>
+            <p>🔧 Generated using Go benchmarks and Python visualization tools</p>
+            <p>📊 Data source: benchmark_results_2025-05-27_15-48-00.txt</p>
+        </div>
+    </div>
+
+    <script>
+        // Set current date
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString();
+    </script>
+</body>
+</html> 
